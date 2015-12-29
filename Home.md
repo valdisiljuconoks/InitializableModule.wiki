@@ -1,6 +1,3 @@
-InitializableModule
-===================
-
 Let's switch to ordinary Asp.Net Mvc application initialization code:
 
 ```csharp
